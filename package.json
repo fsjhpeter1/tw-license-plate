@@ -1,0 +1,19 @@
+{
+  "name": "tw-license-plate",
+  "version": "0.1.0",
+  "description": "Validate and normalize Taiwan vehicle license plate formats.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "taiwan",
+    "license-plate",
+    "validation"
+  ]
+}
